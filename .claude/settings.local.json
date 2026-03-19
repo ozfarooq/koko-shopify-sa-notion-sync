@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"c:\\\\_Work\\\\koko-shopify-sa-notion-sync\")",
+      "WebFetch(domain:www.notion.so)",
+      "Bash(find c:_Workkoko-shopify-sa-notion-sync -type f \\\\\\(-name .env* -o -name *.json -o -name *.config.* -o -name *.yaml -o -name *.yml \\\\\\))",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npx kill-port:*)",
+      "Bash(npx localtunnel:*)",
+      "Bash(npx ts-node:*)"
+    ]
+  }
+}
